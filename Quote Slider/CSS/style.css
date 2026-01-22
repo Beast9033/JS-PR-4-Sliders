@@ -1,0 +1,72 @@
+ body {
+      margin: 0;
+      height: 100vh;
+      background: #f4f1ec;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .page {
+      position: relative;
+      width: 75%;
+      max-width: 900px;
+      min-height: 320px;
+      background: #fff;
+      padding: 60px 80px;
+      border-radius: 6px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+    }
+
+    .page::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 14px;
+      height: 100%;
+      background: linear-gradient(#e0e0e0, #cfcfcf);
+      border-radius: 6px 0 0 6px;
+    }
+
+    .quote {
+      font-size: 1.9rem;
+      line-height: 1.6;
+      font-style: italic;
+      color: #333;
+    }
+
+    .author {
+      margin-top: 30px;
+      text-align: right;
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #555;
+    }
+
+    .edge {
+      position: absolute;
+      top: 0;
+      width: 50px;
+      height: 100%;
+      cursor: pointer;
+    }
+
+    .edge.left {
+      left: 0;
+    }
+
+    .edge.right {
+      right: 0;
+    }
+
+    .hint {
+      position: absolute;
+      bottom: 14px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 0.85rem;
+      color: #999;
+      user-select: none;
+    }
